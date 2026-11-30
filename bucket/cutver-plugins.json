@@ -1,19 +1,19 @@
 {
-    "version": "0.21.0",
+    "version": "0.22.0",
     "description": "Cut a release. Bump SemVer. Every project, every language. (Plugin-enabled build)",
     "homepage": "https://github.com/cutver/cutver",
     "license": "MIT",
-    "notes": "Plugin-enabled build. Install either this or cutver, not both. If both were installed, run: scoop reset cutver-plugins",
+    "notes": "Deprecated: this shim is removed in the next release.  now installs this same plugin-enabled build; uninstall this one and install cutver instead.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/cutver/cutver/releases/download/v0.21.0/cutver-plugins-0.21.0-windows-x86_64.zip",
-            "hash": "1f481d3281bf4227e541521e8c6670b0c09a3d4faee494f9ea5cdc60091243dc",
-            "extract_dir": "cutver-plugins-0.21.0-windows-x86_64"
+            "url": "https://github.com/cutver/cutver/releases/download/v0.22.0/cutver-plugins-0.22.0-windows-x86_64.zip",
+            "hash": "92b802471b287c18c5e8d527f67d0613b1ea3b27cc04c2ce282d81011257cd09",
+            "extract_dir": "cutver-plugins-0.22.0-windows-x86_64"
         },
         "arm64": {
-            "url": "https://github.com/cutver/cutver/releases/download/v0.21.0/cutver-plugins-0.21.0-windows-arm64.zip",
-            "hash": "f00f2c3f7a25d092fe3b8d35bd42ddeb6b74eeb686d6329e5fca4abb7cf31315",
-            "extract_dir": "cutver-plugins-0.21.0-windows-arm64"
+            "url": "https://github.com/cutver/cutver/releases/download/v0.22.0/cutver-plugins-0.22.0-windows-arm64.zip",
+            "hash": "d83958705e6de4fe7be312edb57f7d67366888e841134a8af239dca805d6358b",
+            "extract_dir": "cutver-plugins-0.22.0-windows-arm64"
         }
     },
     "bin": "cutver.exe",
