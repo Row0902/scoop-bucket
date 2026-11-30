@@ -1,18 +1,18 @@
 {
-    "version": "0.21.0",
+    "version": "0.22.0",
     "description": "Cut a release. Bump SemVer. Every project, every language.",
     "homepage": "https://github.com/cutver/cutver",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/cutver/cutver/releases/download/v0.21.0/cutver-0.21.0-windows-x86_64.zip",
-            "hash": "1c409bd4099104e195997d6cd15caccde424acd0a78510c73e23b54c6bceefd1",
-            "extract_dir": "cutver-0.21.0-windows-x86_64"
+            "url": "https://github.com/cutver/cutver/releases/download/v0.22.0/cutver-plugins-0.22.0-windows-x86_64.zip",
+            "hash": "92b802471b287c18c5e8d527f67d0613b1ea3b27cc04c2ce282d81011257cd09",
+            "extract_dir": "cutver-plugins-0.22.0-windows-x86_64"
         },
         "arm64": {
-            "url": "https://github.com/cutver/cutver/releases/download/v0.21.0/cutver-0.21.0-windows-arm64.zip",
-            "hash": "1100c6b3d05a131535474ef3577b01be45e9498cfb1eb33f8243178a8d4a32c5",
-            "extract_dir": "cutver-0.21.0-windows-arm64"
+            "url": "https://github.com/cutver/cutver/releases/download/v0.22.0/cutver-plugins-0.22.0-windows-arm64.zip",
+            "hash": "d83958705e6de4fe7be312edb57f7d67366888e841134a8af239dca805d6358b",
+            "extract_dir": "cutver-plugins-0.22.0-windows-arm64"
         }
     },
     "bin": "cutver.exe",
@@ -22,12 +22,12 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/cutver/cutver/releases/download/v$version/cutver-$version-windows-x86_64.zip",
-                "extract_dir": "cutver-$version-windows-x86_64"
+                "url": "https://github.com/cutver/cutver/releases/download/v$version/cutver-plugins-$version-windows-x86_64.zip",
+                "extract_dir": "cutver-plugins-$version-windows-x86_64"
             },
             "arm64": {
-                "url": "https://github.com/cutver/cutver/releases/download/v$version/cutver-$version-windows-arm64.zip",
-                "extract_dir": "cutver-$version-windows-arm64"
+                "url": "https://github.com/cutver/cutver/releases/download/v$version/cutver-plugins-$version-windows-arm64.zip",
+                "extract_dir": "cutver-plugins-$version-windows-arm64"
             }
         },
         "hash": {
