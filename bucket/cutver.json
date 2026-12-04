@@ -1,18 +1,18 @@
 {
-    "version": "0.22.1",
+    "version": "0.23.0",
     "description": "Cut a release. Bump SemVer. Every project, every language.",
     "homepage": "https://github.com/cutver/cutver",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/cutver/cutver/releases/download/v0.22.1/cutver-plugins-0.22.1-windows-x86_64.zip",
-            "hash": "33cbf25a87a289aaa61d545aeb560c763643b6283043b42b073e3bbc2f5eb142",
-            "extract_dir": "cutver-plugins-0.22.1-windows-x86_64"
+            "url": "https://github.com/cutver/cutver/releases/download/v0.23.0/cutver-plugins-0.23.0-windows-x86_64.zip",
+            "hash": "758a92513046f2764c89eef5b0877165194f81d1c0ce92cdff4a0f8e97e1a978",
+            "extract_dir": "cutver-plugins-0.23.0-windows-x86_64"
         },
         "arm64": {
-            "url": "https://github.com/cutver/cutver/releases/download/v0.22.1/cutver-plugins-0.22.1-windows-arm64.zip",
-            "hash": "c5ee059de2e775ad9847fcff39df6332d923a1f431626b99988fa8ad3754c52a",
-            "extract_dir": "cutver-plugins-0.22.1-windows-arm64"
+            "url": "https://github.com/cutver/cutver/releases/download/v0.23.0/cutver-plugins-0.23.0-windows-arm64.zip",
+            "hash": "c8024531aa4eb872ca2b38cafc5de0ec0c601ae7871965e25a687143a1b0e548",
+            "extract_dir": "cutver-plugins-0.23.0-windows-arm64"
         }
     },
     "bin": "cutver.exe",
