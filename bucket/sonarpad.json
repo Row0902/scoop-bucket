@@ -1,17 +1,17 @@
 {
-    "version": "0.9.36",
+    "version": "0.9.37",
     "description": "Bloc de notas moderno en Rust: lee archivos PDF/EPUB/DOCX, reproduce audiolibros MP3, crea audiolibros con síntesis de voz de alta calidad y gestiona marcadores.",
     "homepage": "https://github.com/Ambro86/Sonarpad",
     "license": "Unlicense",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Ambro86/Sonarpad/releases/download/v0.9.36/sonarpad_x64_en-US.msi",
-            "hash": "88c905e71184390b8bfe2602691b09aa9c34a2610a5d866fd8ca488e283ef780",
+            "url": "https://github.com/Ambro86/Sonarpad/releases/download/v0.9.37/sonarpad_x64_en-US.msi",
+            "hash": "2ce7e5e9608f4e0d77f8a91a1700bdb373bd278467f46c0dcf16bd5fcf2893b5",
             "extract_dir": "PFiles\\Sonarpad"
         },
         "32bit": {
-            "url": "https://github.com/Ambro86/Sonarpad/releases/download/v0.9.36/sonarpad.exe",
-            "hash": "a0312b545a2d397a70c0d4f5e6a0394879f8140d1cdf273107660ee072f57103"
+            "url": "https://github.com/Ambro86/Sonarpad/releases/download/v0.9.37/sonarpad.exe",
+            "hash": "87cf3432ce38170a42c933f49c43445ff28a9e947dc44fece5da8cec9653defa"
         }
     },
     "bin": [
