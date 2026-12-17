@@ -62,12 +62,12 @@ scoop update *
 <!-- apps-table:start -->
 | Nombre | Versión base | Última versión | Sitio oficial |
 |---|---|---|---|
-| cutver | 0.8.0 | 2.0.0 | https://github.com/cutver/cutver |
-| cutver-plugins | 0.13.0 | 1.0.0 | https://github.com/cutver/cutver |
+| cutver | 0.8.0 | 2.1.0 | https://github.com/cutver/cutver |
+| cutver-plugins | 0.13.0 | 2.0.0 | https://github.com/cutver/cutver |
 | music-separator-cpu | 1.6 | 1.9 | https://github.com/GianlucaApollaro/Music-Separator-GUI |
 | music-separator-gpu | 1.6 | 1.9 | https://github.com/GianlucaApollaro/Music-Separator-GUI |
 | open-video-downloader | 3.2.1 | 3.2.1 | https://github.com/jely2002/youtube-dl-gui |
-| sonarpad | 0.8.4 | 0.9.36 | https://github.com/Ambro86/Sonarpad |
+| sonarpad | 0.8.4 | 0.9.37 | https://github.com/Ambro86/Sonarpad |
 | vetube | 3.94 | 3.96 | https://github.com/metalalchemist/VeTube |
 <!-- apps-table:end -->
 
