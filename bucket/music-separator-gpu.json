@@ -1,12 +1,12 @@
 {
-    "version": "1.9",
+    "version": "2.0",
     "description": "Graphical interface for audio source separation.",
     "homepage": "https://github.com/GianlucaApollaro/Music-Separator-GUI",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/GianlucaApollaro/Music-Separator-GUI/releases/download/v1.9/Music_Separator_GUI_v1.9_Windows_GPU.7z",
-            "hash": "057a52fd73040608a71189a6deeea1e4715b97b12e311e9e3db1894d8d9c69d7"
+            "url": "https://github.com/GianlucaApollaro/Music-Separator-GUI/releases/download/v2.0/Music_Separator_GUI_v2.0_Windows_GPU.7z",
+            "hash": "8e94bc14bbb84c02e6b0d6d8e22c3c25b3d5776ca71722036d3139f23740730c"
         }
     },
     "installer": {
